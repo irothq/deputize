@@ -1,0 +1,51 @@
+{
+  "beschreibung": "Untermandat des Einkaufsagenten: nur Angebote per E-Mail, 7 Tage",
+  "claims": {
+    "iss": "urn:jkt:MY-zW15Y7MX5GraYwfPuhGYIFdzhHCUuz1SZn8OM8zI",
+    "iat": 1794009600,
+    "exp": 1794614400,
+    "vct": "urn:agent-mandate:1",
+    "kind": "mandate",
+    "principal": {
+      "kind": "organisation",
+      "id_ref": "key:muster-drehteile",
+      "lvl": "substantial"
+    },
+    "agent": {
+      "operator": "irot Order (Unteragent Angebote)"
+    },
+    "cnf": {
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "l4homY76Wa6ZPzMX6FIdTrBaQ7ojkuhwEZJ2Mn3ehEA",
+        "y": "k4Q5Unjlg4gDDhZ2XBzFEtRxLSqIBV7KIxnwmLpfRu4"
+      }
+    },
+    "scope": [
+      {
+        "action": "procure.request-quote",
+        "counterparty": {
+          "classes": [
+            "lieferantenliste:muster"
+          ]
+        },
+        "channel": [
+          "email"
+        ]
+      }
+    ],
+    "constraints": {
+      "escalate_to_human": [
+        {
+          "when": "amount_over",
+          "amount": "2000",
+          "currency": "EUR"
+        }
+      ]
+    },
+    "parent": "am:sha256:BkxfQsajk96ElS3zBslB_6EcQZupTx_l5aV_uUU3KH8",
+    "depth_max": 0
+  },
+  "sd_jwt": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJ1cm46amt0Ok1ZLXpXMTVZN01YNUdyYVl3ZlB1aEdZSUZkemhIQ1V1ejFTWm44T004ekkiLCJpYXQiOjE3OTQwMDk2MDAsImV4cCI6MTc5NDYxNDQwMCwidmN0IjoidXJuOmFnZW50LW1hbmRhdGU6MSIsImtpbmQiOiJtYW5kYXRlIiwicHJpbmNpcGFsIjp7ImtpbmQiOiJvcmdhbmlzYXRpb24iLCJpZF9yZWYiOiJrZXk6bXVzdGVyLWRyZWh0ZWlsZSIsImx2bCI6InN1YnN0YW50aWFsIn0sImFnZW50Ijp7Im9wZXJhdG9yIjoiaXJvdCBPcmRlciAoVW50ZXJhZ2VudCBBbmdlYm90ZSkifSwiY25mIjp7Imp3ayI6eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2IiwieCI6Imw0aG9tWTc2V2E2WlB6TVg2RklkVHJCYVE3b2prdWh3RVpKMk1uM2VoRUEiLCJ5IjoiazRRNVVuamxnNGdERGhaMlhCekZFdFJ4TFNxSUJWN0tJeG53bUxwZlJ1NCJ9fSwic2NvcGUiOlt7ImFjdGlvbiI6InByb2N1cmUucmVxdWVzdC1xdW90ZSIsImNvdW50ZXJwYXJ0eSI6eyJjbGFzc2VzIjpbImxpZWZlcmFudGVubGlzdGU6bXVzdGVyIl19LCJjaGFubmVsIjpbImVtYWlsIl19XSwiY29uc3RyYWludHMiOnsiZXNjYWxhdGVfdG9faHVtYW4iOlt7IndoZW4iOiJhbW91bnRfb3ZlciIsImFtb3VudCI6IjIwMDAiLCJjdXJyZW5jeSI6IkVVUiJ9XX0sInBhcmVudCI6ImFtOnNoYTI1NjpCa3hmUXNhams5NkVsUzN6QnNsQl82RWNRWnVwVHhfbDVhVl91VVUzS0g4IiwiZGVwdGhfbWF4IjowfQ.1nUx-rmhGJ86TiTMnyy6tdyiqSXSDpn5jA1zTLRuXQSu8KwvwCx9uf41g1zPJEtJSSu7J6vAwef-r1_lMHHdZA~"
+}

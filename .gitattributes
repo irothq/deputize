@@ -1,0 +1,8 @@
+corpus/agent-mandate-verify/** -text
+
+# Nicht in die öffentliche Fassung (git archive): interne Notizen und Planung.
+PLAN.md export-ignore
+ESTADO.md export-ignore
+RELEVO.md export-ignore
+docs/ export-ignore
+web/ export-ignore

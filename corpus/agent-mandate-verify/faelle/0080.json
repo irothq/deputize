@@ -1,0 +1,75 @@
+{
+  "schema": "pruefstand/fall/v1",
+  "id": "agent-mandate-verify/2026/0080",
+  "art": "entscheidung",
+  "titel": "Delegate SD-JWT: Glied aus einer anderen Kette angehängt",
+  "beschreibung": "Delegate SD-JWT: Glied aus einer anderen Kette angehängt",
+  "eingabe": {
+    "jetzt": 1793955720,
+    "vertrauen": {
+      "issuers": {
+        "https://mandatsstelle.example": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "2sQUapnep-PLzBqoq-TsVQdN3IpYgRIxislaMfRy1EU",
+            "y": "8Tn1mGIZ6_EiyNkDvwCuovkWK63H8EOAsJoz3v3y1dk"
+          }
+        ]
+      }
+    },
+    "status": {
+      "lists": {
+        "https://mandatsstelle.example/statuslists/1": "eyJhbGciOiJFUzI1NiIsInR5cCI6InN0YXR1c2xpc3Qrand0In0.eyJzdWIiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXNsaXN0cy8xIiwiaWF0IjoxNzkzOTU1NzEwLCJleHAiOjE3OTM5NTkzMTAsInR0bCI6MzYwMCwic3RhdHVzX2xpc3QiOnsiYml0cyI6MiwibHN0IjoiZU5wallHQmdBQUFBQkFBQiJ9fQ.aZxe5cw80rTiaDEvgY-PRDvp1tkgqY2UZy9QUpaSTVEs2TvcG9MklYNT5rLHb00n_uKcl9h8YF5P9whOMFUCbQ"
+      },
+      "points": {}
+    },
+    "anfrage": {
+      "presentation": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZSIsImlhdCI6MTc5Mzk1NTYwMCwiZXhwIjoxODAxNzMxNjAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1hbmRhdGUiLCJhZ2VudCI6eyJvcGVyYXRvciI6Imlyb3QgT3JkZXIgKEVpbmthdWZzYWdlbnQpIn0sImNuZiI6eyJqd2siOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiIwS3RqY3BVS2VvYlVqdDFvQ2V1X250bHpVdFA4Sy1GTnpKUy1zVDcxYlY0IiwieSI6IkRHeF9ORDhQLV9pcEN0a0hVb2RNTGFMaWpYWWdwMUtKY18yVVBvaVF5eG8ifX0sInNjb3BlIjpbeyJhY3Rpb24iOiJwcm9jdXJlLnJlcXVlc3QtcXVvdGUiLCJjb3VudGVycGFydHkiOnsiY2xhc3NlcyI6WyJsaWVmZXJhbnRlbmxpc3RlOm11c3RlciJdfSwiY2hhbm5lbCI6WyJlbWFpbCIsImFwaSJdfSx7ImFjdGlvbiI6InByb2N1cmUuY29uZmlybS1kZWxpdmVyeSIsImNvdW50ZXJwYXJ0eSI6eyJjbGFzc2VzIjpbImxpZWZlcmFudGVubGlzdGU6bXVzdGVyIl19LCJsaW1pdCI6eyJhbW91bnQiOiI1MDAwIiwiY3VycmVuY3kiOiJFVVIiLCJwZXIiOiJhY3Rpb24ifSwiY2hhbm5lbCI6WyJlbWFpbCIsImFwaSJdfV0sImNvbnN0cmFpbnRzIjp7ImVzY2FsYXRlX3RvX2h1bWFuIjpbeyJ3aGVuIjoiYW1vdW50X292ZXIiLCJhbW91bnQiOiIyMDAwIiwiY3VycmVuY3kiOiJFVVIifV19LCJkZXB0aF9tYXgiOjIsInN0YXR1cyI6eyJzdGF0dXNfbGlzdCI6eyJpZHgiOjAsInVyaSI6Imh0dHBzOi8vbWFuZGF0c3N0ZWxsZS5leGFtcGxlL3N0YXR1c2xpc3RzLzEifSwicG9pbnQiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXMifSwiX3NkIjpbIlN6SUxTbzFoeHNJcFN3bGl0S1l4OGNTY2JFaGdLd09SS0otQ25xNEFNb0kiXSwiX3NkX2FsZyI6InNoYS0yNTYifQ.L05A7cpbeWxa1U9wc_pDFB1usax2soo1CRduQu83iHrN5ABd67EAeobqTVE_iOAJrIuCTPOlHYssttWdj8UNuQ~WyJOeEZnMEpUZlNabnpwUUkxeDRMdWxBIiwicHJpbmNpcGFsIix7ImtpbmQiOiJvcmdhbmlzYXRpb24iLCJpZF9yZWYiOiJrZXk6bXVzdGVyLWRyZWh0ZWlsZSIsImx2bCI6InN1YnN0YW50aWFsIn1d~~eyJhbGciOiJFUzI1NiIsInR5cCI6ImtiLXNkLWp3dCtrYiJ9.eyJpYXQiOjE3OTM5NTU2NjAsImF1ZCI6InVybjpqa3Q6VE5ISmM5ckRvcXJuU191aHhvVU1hTmZNSmMxNEc1dXdLVWpfM2VfVmNKQSIsIm5vbmNlIjoibWpROXI3MndzZG5SY0JWOENpajlhQSIsIl9zZF9hbGciOiJzaGEtMjU2IiwiZGVsZWdhdGVfcGF5bG9hZCI6W3siLi4uIjoiemRadklGQ1pvcGt4US1VSjhwU2tfUm80cjFxaGJGaWJTREZRRTFHV21iOCJ9XSwic2RfaGFzaCI6ImJ6YzFwc0RRak9hckNueFpRQ0cxU1FhU1NhOUR5TUxJNFE1VjZVZDFhek0ifQ.ZqA_-DKLRZip93YRVqfa8TbkMBpsu8uDIuNwwkQOrI9SVpTJBLAcEWXnEx60fKfAVaX0gclT8NW_yndgvtlK2g~WyJZXzFEQlFwQjh5Q1ZwajJ4bDdYbUtnIix7ImlhdCI6MTc5Mzk1NTY2MCwiZXhwIjoxNzk0NTYwNDAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1hbmRhdGUiLCJwcmluY2lwYWwiOnsia2luZCI6Im9yZ2FuaXNhdGlvbiIsImlkX3JlZiI6ImtleTptdXN0ZXItZHJlaHRlaWxlIiwibHZsIjoic3Vic3RhbnRpYWwifSwiYWdlbnQiOnsib3BlcmF0b3IiOiJVbnRlcmFnZW50In0sImNuZiI6eyJqd2siOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJsNGhvbVk3NldhNlpQek1YNkZJZFRyQmFRN29qa3Vod0VaSjJNbjNlaEVBIiwieSI6Ims0UTVVbmpsZzRnRERoWjJYQnpGRXRSeExTcUlCVjdLSXhud21McGZSdTQifX0sInNjb3BlIjpbeyJhY3Rpb24iOiJwcm9jdXJlLnJlcXVlc3QtcXVvdGUiLCJjb3VudGVycGFydHkiOnsiY2xhc3NlcyI6WyJsaWVmZXJhbnRlbmxpc3RlOm11c3RlciJdfSwiY2hhbm5lbCI6WyJlbWFpbCJdfV0sImNvbnN0cmFpbnRzIjp7ImVzY2FsYXRlX3RvX2h1bWFuIjpbeyJ3aGVuIjoiYW1vdW50X292ZXIiLCJhbW91bnQiOiIyMDAwIiwiY3VycmVuY3kiOiJFVVIifV19LCJkZXB0aF9tYXgiOjB9XQ~eyJhbGciOiJFUzI1NiIsInR5cCI6ImtiK2p3dCJ9.eyJpYXQiOjE3OTM5NTU3MTUsImF1ZCI6Imh0dHBzOi8vbGllZmVyYW50LmV4YW1wbGUiLCJub25jZSI6Im4ta29ycHVzLTAwMDEiLCJzZF9oYXNoIjoicEJaWXgwWFl0c2dSMkpXWjBURzZ4T3kwWFVyeGNvalc1czRqVkFYQWdxayJ9.a61ZCI8wIG5nkxO-SNBITforAOktve8K4N3bqKBfw-Cz0thn6c6sxCDctHN6dkj6HkydfXp-rlONU4VyA77wVA",
+      "chain": [],
+      "aud": "https://lieferant.example",
+      "nonce": "n-korpus-0001",
+      "action": {
+        "name": "procure.request-quote",
+        "channel": "email",
+        "counterparty": {
+          "classes": [
+            "lieferantenliste:muster"
+          ]
+        }
+      },
+      "context": {}
+    }
+  },
+  "erwartet": {
+    "decision": {
+      "exakt": "deny"
+    },
+    "reasons": {
+      "menge": [
+        "chain_parent_mismatch"
+      ]
+    },
+    "notes": {
+      "menge": []
+    }
+  },
+  "rechtsgrundlage": [
+    {
+      "fundstelle": "Agent Mandate v1 § 11",
+      "abgerufen": "2026-11-06"
+    }
+  ],
+  "gueltig_ab": "2026-11-06",
+  "gueltig_bis": null,
+  "status": "entwurf",
+  "herkunft": {
+    "erzeugt": "ki",
+    "quelle": "corpus/erzeuge.py",
+    "erzeugt_am": "2026-11-06"
+  },
+  "tags": [
+    "dsd-jwt",
+    "kette"
+  ]
+}

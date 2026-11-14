@@ -1,0 +1,75 @@
+{
+  "schema": "pruefstand/fall/v1",
+  "id": "agent-mandate-verify/2026/0047",
+  "art": "entscheidung",
+  "titel": "Puls vor 1 Stunde",
+  "beschreibung": "Puls vor 1 Stunde",
+  "eingabe": {
+    "jetzt": 1793955720,
+    "vertrauen": {
+      "issuers": {
+        "https://mandatsstelle.example": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "2sQUapnep-PLzBqoq-TsVQdN3IpYgRIxislaMfRy1EU",
+            "y": "8Tn1mGIZ6_EiyNkDvwCuovkWK63H8EOAsJoz3v3y1dk"
+          }
+        ]
+      }
+    },
+    "status": {
+      "lists": {
+        "https://mandatsstelle.example/statuslists/1": "eyJhbGciOiJFUzI1NiIsInR5cCI6InN0YXR1c2xpc3Qrand0In0.eyJzdWIiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXNsaXN0cy8xIiwiaWF0IjoxNzkzOTU1NzEwLCJleHAiOjE3OTM5NTkzMTAsInR0bCI6MzYwMCwic3RhdHVzX2xpc3QiOnsiYml0cyI6MiwibHN0IjoiZU5wallHQmdBQUFBQkFBQiJ9fQ.aZxe5cw80rTiaDEvgY-PRDvp1tkgqY2UZy9QUpaSTVEs2TvcG9MklYNT5rLHb00n_uKcl9h8YF5P9whOMFUCbQ"
+      },
+      "points": {
+        "https://mandatsstelle.example/status/am:sha256:qKA-C6fEKykw8VXa5RKVocJfp3Uq64p3vyn3yLrwE5I": "eyJhbGciOiJFUzI1NiIsInR5cCI6Im1hbmRhdGUtc3RhdHVzK2p3dCJ9.eyJtYW5kYXRlX2lkIjoiYW06c2hhMjU2OnFLQS1DNmZFS3lrdzhWWGE1UktWb2NKZnAzVXE2NHAzdnluM3lMcndFNUkiLCJzdGF0dXMiOiJ2YWxpZCIsImlhdCI6MTc5Mzk1NTcxNSwiZXhwIjoxNzkzOTU1Nzc1LCJwdWxzZSI6eyJsYXN0X2NvbmZpcm1lZCI6MTc5Mzk1MjEyMCwiY2FwYWNpdHkiOiJmdWxsIn19.a1mvkEA8dGcqxamD0zsqVuXrRClgVwdUVuXCsd0ciQTBbaRCekjSjhp7hHwN3325q7jIiEjzGipUkNIvxHACcA"
+      }
+    },
+    "anfrage": {
+      "presentation": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZSIsImlhdCI6MTc5Mzk1NTYwMCwiZXhwIjoxODAxNzMxNjAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1hbmRhdGUiLCJhZ2VudCI6eyJvcGVyYXRvciI6Imlyb3QgT3JkZXIgKEVpbmthdWZzYWdlbnQpIn0sImNuZiI6eyJqd2siOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiIwS3RqY3BVS2VvYlVqdDFvQ2V1X250bHpVdFA4Sy1GTnpKUy1zVDcxYlY0IiwieSI6IkRHeF9ORDhQLV9pcEN0a0hVb2RNTGFMaWpYWWdwMUtKY18yVVBvaVF5eG8ifX0sInNjb3BlIjpbeyJhY3Rpb24iOiJwcm9jdXJlLnJlcXVlc3QtcXVvdGUiLCJjb3VudGVycGFydHkiOnsiY2xhc3NlcyI6WyJsaWVmZXJhbnRlbmxpc3RlOm11c3RlciJdfSwiY2hhbm5lbCI6WyJlbWFpbCIsImFwaSJdfSx7ImFjdGlvbiI6InByb2N1cmUuY29uZmlybS1kZWxpdmVyeSIsImNvdW50ZXJwYXJ0eSI6eyJjbGFzc2VzIjpbImxpZWZlcmFudGVubGlzdGU6bXVzdGVyIl19LCJsaW1pdCI6eyJhbW91bnQiOiI1MDAwIiwiY3VycmVuY3kiOiJFVVIiLCJwZXIiOiJhY3Rpb24ifSwiY2hhbm5lbCI6WyJlbWFpbCIsImFwaSJdfV0sImNvbnN0cmFpbnRzIjp7InJlcXVpcmVzX2ZyZXNoX3B1bHNlX3MiOjg2NDAwfSwiZGVwdGhfbWF4IjoyLCJzdGF0dXMiOnsic3RhdHVzX2xpc3QiOnsiaWR4IjowLCJ1cmkiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXNsaXN0cy8xIn0sInBvaW50IjoiaHR0cHM6Ly9tYW5kYXRzc3RlbGxlLmV4YW1wbGUvc3RhdHVzIn0sIl9zZCI6WyI4eWcyeWpFUGRpb2tQVnhyYzNGaVJaVUpMSDY5OVpzTkFnOU4xMDlxWkFvIl0sIl9zZF9hbGciOiJzaGEtMjU2In0.rzlOnnY4g-314ExVgmNovVW8z-VWwZEewz-hDGjL2Dj4Ejdaq7rS_gc_W-m_fw7tos0Qt4ixYLlXIUZZcpoPQA~WyJTQVl0WElYT0dqbXMtdV9xZVlWRVNnIiwicHJpbmNpcGFsIix7ImtpbmQiOiJvcmdhbmlzYXRpb24iLCJpZF9yZWYiOiJrZXk6bXVzdGVyLWRyZWh0ZWlsZSIsImx2bCI6InN1YnN0YW50aWFsIn1d~eyJhbGciOiJFUzI1NiIsInR5cCI6ImtiK2p3dCJ9.eyJpYXQiOjE3OTM5NTU3MTUsImF1ZCI6Imh0dHBzOi8vbGllZmVyYW50LmV4YW1wbGUiLCJub25jZSI6Im4ta29ycHVzLTAwMDEiLCJzZF9oYXNoIjoiY2xaSUZHeWhsYzhMQ0JHOHJIZndMa0Z2V3JZam5Va1Z5Nk02VzhzSnZaNCJ9.Mq6wPdJjSB4ZpS-k8B_W6VUa76lMhtv8RE78waa4Zl6gxthpujcrJ2RAwAtTvrggAMCfdpa1NY3bghrFubqLKw",
+      "chain": [],
+      "aud": "https://lieferant.example",
+      "nonce": "n-korpus-0001",
+      "action": {
+        "name": "procure.request-quote",
+        "channel": "email",
+        "counterparty": {
+          "classes": [
+            "lieferantenliste:muster"
+          ]
+        }
+      },
+      "context": {}
+    }
+  },
+  "erwartet": {
+    "decision": {
+      "exakt": "allow"
+    },
+    "reasons": {
+      "menge": []
+    },
+    "notes": {
+      "menge": []
+    }
+  },
+  "rechtsgrundlage": [
+    {
+      "fundstelle": "Agent Mandate v1 § 7",
+      "abgerufen": "2026-11-06"
+    }
+  ],
+  "gueltig_ab": "2026-11-06",
+  "gueltig_bis": null,
+  "status": "entwurf",
+  "herkunft": {
+    "erzeugt": "ki",
+    "quelle": "corpus/erzeuge.py",
+    "erzeugt_am": "2026-11-06"
+  },
+  "tags": [
+    "puls",
+    "status"
+  ]
+}

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deputize"
+version = "0.1.0"
+description = "irot Deputize: reference implementation of the Agent Mandate profile (SD-JWT VC) – issue, verify, status and revoke powers of attorney for AI agents."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.12"
+# Code Apache-2.0; spec/, Schema und corpus/ CC-BY-4.0 (siehe README).
+dependencies = ["cryptography>=42", "jsonschema>=4.21"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pyyaml>=6", "ruff>=0.6"]
+
+[project.scripts]
+deputize = "deputize.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+deputize = ["schema/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "BLE", "UP", "SIM", "RUF"]
+# Deutsche Texte mit typografischen Zeichen (–, «», ≤) sind hier gewollt.
+ignore = ["RUF001", "RUF002", "RUF003"]

@@ -1,0 +1,80 @@
+{
+  "beschreibung": "Instandhaltungsagent: Ersatzteile nachbestellen, 300 € je Teil, 1.000 € im Monat",
+  "claims": {
+    "iss": "https://mandatsstelle.example",
+    "iat": 1793923200,
+    "exp": 1801699200,
+    "vct": "urn:agent-mandate:1",
+    "kind": "mandate",
+    "principal": {
+      "kind": "organisation",
+      "id_ref": "key:muster-drehteile",
+      "lvl": "substantial"
+    },
+    "agent": {
+      "operator": "irot Order (Instandhaltungsagent)"
+    },
+    "cnf": {
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "ihrijNFkdAI75i1ahVAqpBTrHX6WZ9JRg68YNLd-svA",
+        "y": "P1P6bvJgVwpPwpzgJLKLopjcc6sERHvD3oZ-UzTESug"
+      }
+    },
+    "scope": [
+      {
+        "action": "procure.order-spare-part",
+        "description": "Verschleißteile nachbestellen, bis 300 € je Teil und 1.000 € je Monat",
+        "counterparty": {
+          "classes": [
+            "lieferantenliste:muster"
+          ]
+        },
+        "limit": {
+          "amount": "300",
+          "currency": "EUR",
+          "per": "action"
+        },
+        "channel": [
+          "api"
+        ]
+      },
+      {
+        "action": "procure.order-spare-part",
+        "counterparty": {
+          "classes": [
+            "lieferantenliste:muster"
+          ]
+        },
+        "limit": {
+          "amount": "1000",
+          "currency": "EUR",
+          "per": "month"
+        },
+        "channel": [
+          "api"
+        ]
+      }
+    ],
+    "constraints": {
+      "max_actions": 20,
+      "escalate_to_human": [
+        {
+          "when": "amount_over",
+          "amount": "150",
+          "currency": "EUR"
+        }
+      ]
+    },
+    "depth_max": 0,
+    "status": {
+      "status_list": {
+        "idx": 6,
+        "uri": "https://mandatsstelle.example/statuslists/1"
+      },
+      "point": "https://mandatsstelle.example/status"
+    }
+  },
+  "sd_jwt": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZSIsImlhdCI6MTc5MzkyMzIwMCwiZXhwIjoxODAxNjk5MjAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1hbmRhdGUiLCJhZ2VudCI6eyJvcGVyYXRvciI6Imlyb3QgT3JkZXIgKEluc3RhbmRoYWx0dW5nc2FnZW50KSJ9LCJjbmYiOnsiandrIjp7Imt0eSI6IkVDIiwiY3J2IjoiUC0yNTYiLCJ4IjoiaWhyaWpORmtkQUk3NWkxYWhWQXFwQlRySFg2V1o5SlJnNjhZTkxkLXN2QSIsInkiOiJQMVA2YnZKZ1Z3cFB3cHpnSkxLTG9wamNjNnNFUkh2RDNvWi1VelRFU3VnIn19LCJzY29wZSI6W3siYWN0aW9uIjoicHJvY3VyZS5vcmRlci1zcGFyZS1wYXJ0IiwiZGVzY3JpcHRpb24iOiJWZXJzY2hsZWnDn3RlaWxlIG5hY2hiZXN0ZWxsZW4sIGJpcyAzMDAg4oKsIGplIFRlaWwgdW5kIDEuMDAwIOKCrCBqZSBNb25hdCIsImNvdW50ZXJwYXJ0eSI6eyJjbGFzc2VzIjpbImxpZWZlcmFudGVubGlzdGU6bXVzdGVyIl19LCJsaW1pdCI6eyJhbW91bnQiOiIzMDAiLCJjdXJyZW5jeSI6IkVVUiIsInBlciI6ImFjdGlvbiJ9LCJjaGFubmVsIjpbImFwaSJdfSx7ImFjdGlvbiI6InByb2N1cmUub3JkZXItc3BhcmUtcGFydCIsImNvdW50ZXJwYXJ0eSI6eyJjbGFzc2VzIjpbImxpZWZlcmFudGVubGlzdGU6bXVzdGVyIl19LCJsaW1pdCI6eyJhbW91bnQiOiIxMDAwIiwiY3VycmVuY3kiOiJFVVIiLCJwZXIiOiJtb250aCJ9LCJjaGFubmVsIjpbImFwaSJdfV0sImNvbnN0cmFpbnRzIjp7Im1heF9hY3Rpb25zIjoyMCwiZXNjYWxhdGVfdG9faHVtYW4iOlt7IndoZW4iOiJhbW91bnRfb3ZlciIsImFtb3VudCI6IjE1MCIsImN1cnJlbmN5IjoiRVVSIn1dfSwiZGVwdGhfbWF4IjowLCJzdGF0dXMiOnsic3RhdHVzX2xpc3QiOnsiaWR4Ijo2LCJ1cmkiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXNsaXN0cy8xIn0sInBvaW50IjoiaHR0cHM6Ly9tYW5kYXRzc3RlbGxlLmV4YW1wbGUvc3RhdHVzIn0sIl9zZCI6WyIxYmE1WHFWUmR1ZWZYVGtiV3NTMXZOTFg3UHJqcUdyZG50QjE4QTA1N1ZBIl0sIl9zZF9hbGciOiJzaGEtMjU2In0.1m7SGSZhod_D-9LOEO6wvQf94jAK3E9E5XzpoQq_Q2etfBNgYiepTZXIYMWbHHKCZbrlJA3vfUfbwrtkX_rkHA~WyJCek5KNUFkMFRoTTdJS25ZM09kdkJBIiwicHJpbmNpcGFsIix7ImtpbmQiOiJvcmdhbmlzYXRpb24iLCJpZF9yZWYiOiJrZXk6bXVzdGVyLWRyZWh0ZWlsZSIsImx2bCI6InN1YnN0YW50aWFsIn1d~"
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "pruefstand/fall/v1",
+  "id": "agent-mandate-verify/2026/0016",
+  "art": "entscheidung",
+  "titel": "Disclosure nach dem KB-JWT entfernt",
+  "beschreibung": "Disclosure nach dem KB-JWT entfernt",
+  "eingabe": {
+    "jetzt": 1793955720,
+    "vertrauen": {
+      "issuers": {
+        "https://mandatsstelle.example": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "2sQUapnep-PLzBqoq-TsVQdN3IpYgRIxislaMfRy1EU",
+            "y": "8Tn1mGIZ6_EiyNkDvwCuovkWK63H8EOAsJoz3v3y1dk"
+          }
+        ]
+      }
+    },
+    "status": {
+      "lists": {
+        "https://mandatsstelle.example/statuslists/1": "eyJhbGciOiJFUzI1NiIsInR5cCI6InN0YXR1c2xpc3Qrand0In0.eyJzdWIiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXNsaXN0cy8xIiwiaWF0IjoxNzkzOTU1NzEwLCJleHAiOjE3OTM5NTkzMTAsInR0bCI6MzYwMCwic3RhdHVzX2xpc3QiOnsiYml0cyI6MiwibHN0IjoiZU5wallHQmdBQUFBQkFBQiJ9fQ.aZxe5cw80rTiaDEvgY-PRDvp1tkgqY2UZy9QUpaSTVEs2TvcG9MklYNT5rLHb00n_uKcl9h8YF5P9whOMFUCbQ"
+      },
+      "points": {}
+    },
+    "anfrage": {
+      "presentation": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZSIsImlhdCI6MTc5Mzk1NTYwMCwiZXhwIjoxODAxNzMxNjAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1hbmRhdGUiLCJhZ2VudCI6eyJvcGVyYXRvciI6Imlyb3QgT3JkZXIgKEVpbmthdWZzYWdlbnQpIn0sImNuZiI6eyJqd2siOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiIwS3RqY3BVS2VvYlVqdDFvQ2V1X250bHpVdFA4Sy1GTnpKUy1zVDcxYlY0IiwieSI6IkRHeF9ORDhQLV9pcEN0a0hVb2RNTGFMaWpYWWdwMUtKY18yVVBvaVF5eG8ifX0sInNjb3BlIjpbeyJhY3Rpb24iOiJwcm9jdXJlLnJlcXVlc3QtcXVvdGUiLCJjb3VudGVycGFydHkiOnsiY2xhc3NlcyI6WyJsaWVmZXJhbnRlbmxpc3RlOm11c3RlciJdfSwiY2hhbm5lbCI6WyJlbWFpbCIsImFwaSJdfSx7ImFjdGlvbiI6InByb2N1cmUuY29uZmlybS1kZWxpdmVyeSIsImNvdW50ZXJwYXJ0eSI6eyJjbGFzc2VzIjpbImxpZWZlcmFudGVubGlzdGU6bXVzdGVyIl19LCJsaW1pdCI6eyJhbW91bnQiOiI1MDAwIiwiY3VycmVuY3kiOiJFVVIiLCJwZXIiOiJhY3Rpb24ifSwiY2hhbm5lbCI6WyJlbWFpbCIsImFwaSJdfV0sImNvbnN0cmFpbnRzIjp7ImVzY2FsYXRlX3RvX2h1bWFuIjpbeyJ3aGVuIjoiYW1vdW50X292ZXIiLCJhbW91bnQiOiIyMDAwIiwiY3VycmVuY3kiOiJFVVIifV19LCJkZXB0aF9tYXgiOjIsInN0YXR1cyI6eyJzdGF0dXNfbGlzdCI6eyJpZHgiOjAsInVyaSI6Imh0dHBzOi8vbWFuZGF0c3N0ZWxsZS5leGFtcGxlL3N0YXR1c2xpc3RzLzEifSwicG9pbnQiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXMifSwiX3NkIjpbIjhBcjlNWDk4QzZtVG5SZmZDcXo0aGtJakFkdVI5bnEzWjBfVXRBRmNMY3ciLCJCanptRE91WnJHUmJFb0ppTlFYQUlxb3NubGxQS0pvek43X3RMeG1CMHlZIl0sIl9zZF9hbGciOiJzaGEtMjU2In0.t5xXGnI8SIiVRhPIPe_F4XeKXZe64KWgTFB1Jo0zlDpWXMIRacIt_6_IHXB--rcGzpjMunQNDQnEzIdCetd1Aw~WyJlY2VydXItTkY3TWxzbF9VMjl6Ukt3IiwicHJpbmNpcGFsIix7ImtpbmQiOiJvcmdhbmlzYXRpb24iLCJpZF9yZWYiOiJrZXk6bXVzdGVyLWRyZWh0ZWlsZSIsImx2bCI6InN1YnN0YW50aWFsIn1d~eyJhbGciOiJFUzI1NiIsInR5cCI6ImtiK2p3dCJ9.eyJpYXQiOjE3OTM5NTU3MTUsImF1ZCI6Imh0dHBzOi8vbGllZmVyYW50LmV4YW1wbGUiLCJub25jZSI6Im4ta29ycHVzLTAwMDEiLCJzZF9oYXNoIjoiRTIyREpsZi1hN2RDMUpCMFdieERDdlF5NHZwNDY5MWZDX0VWM1NSVVQxTSJ9.7mgp9EXZ3qONIUD9ngnVc4Dws3hxLydHRdbsqNuCE1QkHS__mI6qTEnQUgXZ1eK3aXNgOyKFl2JwZ8tBolnHMA",
+      "chain": [],
+      "aud": "https://lieferant.example",
+      "nonce": "n-korpus-0001",
+      "action": {
+        "name": "procure.request-quote",
+        "channel": "email",
+        "counterparty": {
+          "classes": [
+            "lieferantenliste:muster"
+          ]
+        }
+      },
+      "context": {}
+    }
+  },
+  "erwartet": {
+    "decision": {
+      "exakt": "deny"
+    },
+    "reasons": {
+      "menge": [
+        "sd_hash_mismatch"
+      ]
+    },
+    "notes": {
+      "menge": []
+    }
+  },
+  "rechtsgrundlage": [
+    {
+      "fundstelle": "Agent Mandate v1 § 4",
+      "abgerufen": "2026-11-06"
+    }
+  ],
+  "gueltig_ab": "2026-11-06",
+  "gueltig_bis": null,
+  "status": "entwurf",
+  "herkunft": {
+    "erzeugt": "ki",
+    "quelle": "corpus/erzeuge.py",
+    "erzeugt_am": "2026-11-06"
+  },
+  "tags": [
+    "kb",
+    "sd-jwt"
+  ]
+}

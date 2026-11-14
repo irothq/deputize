@@ -1,0 +1,57 @@
+{
+  "beschreibung": "Verkaufsagent: Listenpreise und Lieferzeiten, keine Rabatte",
+  "claims": {
+    "iss": "https://mandatsstelle.example",
+    "iat": 1793923200,
+    "exp": 1801699200,
+    "vct": "urn:agent-mandate:1",
+    "kind": "mandate",
+    "principal": {
+      "kind": "organisation",
+      "id_ref": "key:muster-drehteile",
+      "lvl": "substantial"
+    },
+    "agent": {
+      "operator": "irot Order (Verkaufsagent)"
+    },
+    "cnf": {
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "nZAq0G-slb04_iamF-JLw-VMd4uIodSkOXYjTgEPqYg",
+        "y": "nxxKn2k-zj_qyyper2vjQb4LuEYLiP1m6euppI5ffMQ"
+      }
+    },
+    "scope": [
+      {
+        "action": "sales.quote.list-price",
+        "counterparty": {
+          "any": true
+        }
+      },
+      {
+        "action": "sales.confirm-lead-time",
+        "counterparty": {
+          "any": true
+        }
+      }
+    ],
+    "constraints": {
+      "escalate_to_human": [
+        {
+          "when": "action",
+          "action": "sales.quote.list-price"
+        }
+      ]
+    },
+    "depth_max": 0,
+    "status": {
+      "status_list": {
+        "idx": 1,
+        "uri": "https://mandatsstelle.example/statuslists/1"
+      },
+      "point": "https://mandatsstelle.example/status"
+    }
+  },
+  "sd_jwt": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZSIsImlhdCI6MTc5MzkyMzIwMCwiZXhwIjoxODAxNjk5MjAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1hbmRhdGUiLCJhZ2VudCI6eyJvcGVyYXRvciI6Imlyb3QgT3JkZXIgKFZlcmthdWZzYWdlbnQpIn0sImNuZiI6eyJqd2siOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJuWkFxMEctc2xiMDRfaWFtRi1KTHctVk1kNHVJb2RTa09YWWpUZ0VQcVlnIiwieSI6Im54eEtuMmstempfcXl5cGVyMnZqUWI0THVFWUxpUDFtNmV1cHBJNWZmTVEifX0sInNjb3BlIjpbeyJhY3Rpb24iOiJzYWxlcy5xdW90ZS5saXN0LXByaWNlIiwiY291bnRlcnBhcnR5Ijp7ImFueSI6dHJ1ZX19LHsiYWN0aW9uIjoic2FsZXMuY29uZmlybS1sZWFkLXRpbWUiLCJjb3VudGVycGFydHkiOnsiYW55Ijp0cnVlfX1dLCJjb25zdHJhaW50cyI6eyJlc2NhbGF0ZV90b19odW1hbiI6W3sid2hlbiI6ImFjdGlvbiIsImFjdGlvbiI6InNhbGVzLnF1b3RlLmxpc3QtcHJpY2UifV19LCJkZXB0aF9tYXgiOjAsInN0YXR1cyI6eyJzdGF0dXNfbGlzdCI6eyJpZHgiOjEsInVyaSI6Imh0dHBzOi8vbWFuZGF0c3N0ZWxsZS5leGFtcGxlL3N0YXR1c2xpc3RzLzEifSwicG9pbnQiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXMifSwiX3NkIjpbIjdBa0d1UEVHcnpJOE1YbFJ0Zm9Hby1hTjdGTV9UUHcxNklLblhVRVZNV2MiXSwiX3NkX2FsZyI6InNoYS0yNTYifQ.d1IQtiQE4wtPd8Lca1GE82eSZ02SICCO5FTVlhzPt-qsy4U0SE_epeE4ZT8z3jsKqrUkEyFsiK6XzCKpXOJLFg~WyJqRUNjM1pMWU4wOVAxSFk2dW9UN2xnIiwicHJpbmNpcGFsIix7ImtpbmQiOiJvcmdhbmlzYXRpb24iLCJpZF9yZWYiOiJrZXk6bXVzdGVyLWRyZWh0ZWlsZSIsImx2bCI6InN1YnN0YW50aWFsIn1d~"
+}

@@ -1,0 +1,469 @@
+[
+  {
+    "regel": "vct-falsch",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/vct",
+        "urn:agent-mandate:2"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/vct"
+    }
+  },
+  {
+    "regel": "kind-unbekannt",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/kind",
+        "power"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/kind"
+    }
+  },
+  {
+    "regel": "principal-fehlt",
+    "basis": "01",
+    "aenderung": [
+      [
+        "del",
+        "/principal"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/"
+    }
+  },
+  {
+    "regel": "id-ref-ohne-praefix",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/principal/id_ref",
+        "muster"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/principal/id_ref"
+    }
+  },
+  {
+    "regel": "lvl-unbekannt",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/principal/lvl",
+        "maximal"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/principal/lvl"
+    }
+  },
+  {
+    "regel": "agent-fehlt",
+    "basis": "01",
+    "aenderung": [
+      [
+        "del",
+        "/agent"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/"
+    }
+  },
+  {
+    "regel": "agent-bei-meta",
+    "basis": "06",
+    "aenderung": [
+      [
+        "set",
+        "/agent",
+        {
+          "operator": "x"
+        }
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/"
+    }
+  },
+  {
+    "regel": "mode-fehlt-bei-meta",
+    "basis": "06",
+    "aenderung": [
+      [
+        "del",
+        "/mode"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/"
+    }
+  },
+  {
+    "regel": "meta-ohne-tiefe",
+    "basis": "06",
+    "aenderung": [
+      [
+        "set",
+        "/depth_max",
+        0
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/depth_max"
+    }
+  },
+  {
+    "regel": "cnf-mit-privatem-schluessel",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/cnf/jwk/d",
+        "AAAA"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/cnf/jwk"
+    }
+  },
+  {
+    "regel": "cnf-falsche-kurve",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/cnf/jwk/crv",
+        "P-384"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/cnf/jwk/crv"
+    }
+  },
+  {
+    "regel": "scope-leer",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/scope",
+        []
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/scope"
+    }
+  },
+  {
+    "regel": "aktion-grossbuchstaben",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/scope/0/action",
+        "Procure.Quote"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/scope/0/action"
+    }
+  },
+  {
+    "regel": "aktion-alles",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/scope/0/action",
+        "*"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/scope/0/action"
+    }
+  },
+  {
+    "regel": "gegenpartei-zwei-arten",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/scope/0/counterparty/any",
+        true
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/scope/0/counterparty"
+    }
+  },
+  {
+    "regel": "gegenpartei-leer",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/scope/0/counterparty",
+        {}
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/scope/0/counterparty"
+    }
+  },
+  {
+    "regel": "betrag-als-zahl",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/scope/1/limit/amount",
+        5000
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/scope/1/limit/amount"
+    }
+  },
+  {
+    "regel": "betrag-drei-nachkommastellen",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/scope/1/limit/amount",
+        "5000.001"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/scope/1/limit/amount"
+    }
+  },
+  {
+    "regel": "waehrung-klein",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/scope/1/limit/currency",
+        "eur"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/scope/1/limit/currency"
+    }
+  },
+  {
+    "regel": "zeitraum-unbekannt",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/scope/1/limit/per",
+        "week"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/scope/1/limit/per"
+    }
+  },
+  {
+    "regel": "kanal-unbekannt",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/scope/0/channel",
+        [
+          "fax"
+        ]
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/scope/0/channel/0"
+    }
+  },
+  {
+    "regel": "eskalation-unbekannt",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/constraints/escalate_to_human/0",
+        {
+          "when": "always"
+        }
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/constraints/escalate_to_human/0"
+    }
+  },
+  {
+    "regel": "tiefe-zu-gross",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/depth_max",
+        9
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/depth_max"
+    }
+  },
+  {
+    "regel": "rechtsordnung-klein",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/liability/jurisdiction",
+        "de"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/liability/jurisdiction"
+    }
+  },
+  {
+    "regel": "parent-format",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/parent",
+        "am:md5:abc"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/parent"
+    }
+  },
+  {
+    "regel": "scope-fremdes-feld",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/scope/0/discount",
+        "10%"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/scope/0"
+    }
+  },
+  {
+    "regel": "status-ohne-idx",
+    "basis": "01",
+    "aenderung": [
+      [
+        "del",
+        "/status/status_list/idx"
+      ]
+    ],
+    "erwartet": {
+      "code": "schema_invalid",
+      "pfad": "/status/status_list"
+    }
+  },
+  {
+    "regel": "exp-vor-iat",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/exp",
+        1793923199
+      ]
+    ],
+    "erwartet": {
+      "code": "exp_not_after_iat",
+      "pfad": "/exp"
+    }
+  },
+  {
+    "regel": "nbf-nach-exp",
+    "basis": "01",
+    "aenderung": [
+      [
+        "set",
+        "/nbf",
+        1801785600
+      ]
+    ],
+    "erwartet": {
+      "code": "nbf_not_before_exp",
+      "pfad": "/nbf"
+    }
+  },
+  {
+    "regel": "valid-until-nach-exp",
+    "basis": "03",
+    "aenderung": [
+      [
+        "set",
+        "/scope/0/valid_until",
+        1801785600
+      ]
+    ],
+    "erwartet": {
+      "code": "valid_until_outside_lifetime",
+      "pfad": "/scope/0/valid_until"
+    }
+  },
+  {
+    "regel": "meta-mit-elternteil",
+    "basis": "06",
+    "aenderung": [
+      [
+        "set",
+        "/parent",
+        "am:sha256:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      ]
+    ],
+    "erwartet": {
+      "code": "meta_must_be_root",
+      "pfad": "/parent"
+    }
+  }
+]

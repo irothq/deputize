@@ -1,0 +1,79 @@
+{
+  "beschreibung": "Einkaufsagent der Pyme: Angebote anfragen, Lieferung bestätigen ≤ 5.000 €",
+  "claims": {
+    "iss": "https://mandatsstelle.example",
+    "iat": 1793923200,
+    "exp": 1801699200,
+    "vct": "urn:agent-mandate:1",
+    "kind": "mandate",
+    "principal": {
+      "kind": "organisation",
+      "id_ref": "key:muster-drehteile",
+      "lvl": "substantial"
+    },
+    "agent": {
+      "operator": "irot Order (Einkaufsagent)"
+    },
+    "cnf": {
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "0KtjcpUKeobUjt1oCeu_ntlzUtP8K-FNzJS-sT71bV4",
+        "y": "DGx_ND8P-_ipCtkHUodMLaLijXYgp1KJc_2UPoiQyxo"
+      }
+    },
+    "scope": [
+      {
+        "action": "procure.request-quote",
+        "counterparty": {
+          "classes": [
+            "lieferantenliste:muster"
+          ]
+        },
+        "channel": [
+          "email",
+          "api"
+        ]
+      },
+      {
+        "action": "procure.confirm-delivery",
+        "counterparty": {
+          "classes": [
+            "lieferantenliste:muster"
+          ]
+        },
+        "limit": {
+          "amount": "5000",
+          "currency": "EUR",
+          "per": "action"
+        },
+        "channel": [
+          "email",
+          "api"
+        ]
+      }
+    ],
+    "constraints": {
+      "escalate_to_human": [
+        {
+          "when": "amount_over",
+          "amount": "2000",
+          "currency": "EUR"
+        }
+      ]
+    },
+    "depth_max": 1,
+    "liability": {
+      "text": "Der Mandant haftet für Handlungen im Umfang dieses Mandats.",
+      "jurisdiction": "DE"
+    },
+    "status": {
+      "status_list": {
+        "idx": 0,
+        "uri": "https://mandatsstelle.example/statuslists/1"
+      },
+      "point": "https://mandatsstelle.example/status"
+    }
+  },
+  "sd_jwt": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZSIsImlhdCI6MTc5MzkyMzIwMCwiZXhwIjoxODAxNjk5MjAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1hbmRhdGUiLCJhZ2VudCI6eyJvcGVyYXRvciI6Imlyb3QgT3JkZXIgKEVpbmthdWZzYWdlbnQpIn0sImNuZiI6eyJqd2siOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiIwS3RqY3BVS2VvYlVqdDFvQ2V1X250bHpVdFA4Sy1GTnpKUy1zVDcxYlY0IiwieSI6IkRHeF9ORDhQLV9pcEN0a0hVb2RNTGFMaWpYWWdwMUtKY18yVVBvaVF5eG8ifX0sInNjb3BlIjpbeyJhY3Rpb24iOiJwcm9jdXJlLnJlcXVlc3QtcXVvdGUiLCJjb3VudGVycGFydHkiOnsiY2xhc3NlcyI6WyJsaWVmZXJhbnRlbmxpc3RlOm11c3RlciJdfSwiY2hhbm5lbCI6WyJlbWFpbCIsImFwaSJdfSx7ImFjdGlvbiI6InByb2N1cmUuY29uZmlybS1kZWxpdmVyeSIsImNvdW50ZXJwYXJ0eSI6eyJjbGFzc2VzIjpbImxpZWZlcmFudGVubGlzdGU6bXVzdGVyIl19LCJsaW1pdCI6eyJhbW91bnQiOiI1MDAwIiwiY3VycmVuY3kiOiJFVVIiLCJwZXIiOiJhY3Rpb24ifSwiY2hhbm5lbCI6WyJlbWFpbCIsImFwaSJdfV0sImNvbnN0cmFpbnRzIjp7ImVzY2FsYXRlX3RvX2h1bWFuIjpbeyJ3aGVuIjoiYW1vdW50X292ZXIiLCJhbW91bnQiOiIyMDAwIiwiY3VycmVuY3kiOiJFVVIifV19LCJkZXB0aF9tYXgiOjEsImxpYWJpbGl0eSI6eyJ0ZXh0IjoiRGVyIE1hbmRhbnQgaGFmdGV0IGbDvHIgSGFuZGx1bmdlbiBpbSBVbWZhbmcgZGllc2VzIE1hbmRhdHMuIiwianVyaXNkaWN0aW9uIjoiREUifSwic3RhdHVzIjp7InN0YXR1c19saXN0Ijp7ImlkeCI6MCwidXJpIjoiaHR0cHM6Ly9tYW5kYXRzc3RlbGxlLmV4YW1wbGUvc3RhdHVzbGlzdHMvMSJ9LCJwb2ludCI6Imh0dHBzOi8vbWFuZGF0c3N0ZWxsZS5leGFtcGxlL3N0YXR1cyJ9LCJfc2QiOlsidlltT3prZzloNkVKQTgzSkpmdG0xd295c1E3RUtmaWdScktuWkFtd04tUSJdLCJfc2RfYWxnIjoic2hhLTI1NiJ9.IDGnOxiy1-jJ0IGK-MKb6upxvRL-BS_2jzak8rBOSgzNWeEqs_8Xzd7SZtASvoMP-JohIz5-Zbq3xABub8TJRA~WyJMaXNXX0dkOVh6bDVzSG9Ic2Jqazl3IiwicHJpbmNpcGFsIix7ImtpbmQiOiJvcmdhbmlzYXRpb24iLCJpZF9yZWYiOiJrZXk6bXVzdGVyLWRyZWh0ZWlsZSIsImx2bCI6InN1YnN0YW50aWFsIn1d~"
+}

@@ -1,0 +1,56 @@
+{
+  "beschreibung": "Unternehmen → Kanzlei-Agent: UStVA übermitteln",
+  "claims": {
+    "iss": "https://mandatsstelle.example",
+    "iat": 1793923200,
+    "exp": 1801699200,
+    "vct": "urn:agent-mandate:1",
+    "kind": "mandate",
+    "principal": {
+      "kind": "organisation",
+      "id_ref": "lei:5299000BEISPIEL0001",
+      "lvl": "high"
+    },
+    "agent": {
+      "operator": "Kanzlei-Agent (Steuerberatung)"
+    },
+    "cnf": {
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "AvrLcIxmj5uVogTnye12wZ-H3OnW0OZhZXqOwG6VLG4",
+        "y": "EIVLPK5u2QYHU08SapfNcCR9usRTgDgpdo6sf-7PWm0"
+      }
+    },
+    "scope": [
+      {
+        "action": "x-tax.submit-vat-advance-return",
+        "description": "Umsatzsteuer-Voranmeldung übermitteln",
+        "counterparty": {
+          "ids": [
+            "de-finanzverwaltung"
+          ]
+        },
+        "channel": [
+          "api"
+        ]
+      }
+    ],
+    "constraints": {
+      "escalate_to_human": [
+        {
+          "when": "counterparty_new"
+        }
+      ]
+    },
+    "depth_max": 0,
+    "status": {
+      "status_list": {
+        "idx": 3,
+        "uri": "https://mandatsstelle.example/statuslists/1"
+      },
+      "point": "https://mandatsstelle.example/status"
+    }
+  },
+  "sd_jwt": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZSIsImlhdCI6MTc5MzkyMzIwMCwiZXhwIjoxODAxNjk5MjAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1hbmRhdGUiLCJhZ2VudCI6eyJvcGVyYXRvciI6IkthbnpsZWktQWdlbnQgKFN0ZXVlcmJlcmF0dW5nKSJ9LCJjbmYiOnsiandrIjp7Imt0eSI6IkVDIiwiY3J2IjoiUC0yNTYiLCJ4IjoiQXZyTGNJeG1qNXVWb2dUbnllMTJ3Wi1IM09uVzBPWmhaWHFPd0c2VkxHNCIsInkiOiJFSVZMUEs1dTJRWUhVMDhTYXBmTmNDUjl1c1JUZ0RncGRvNnNmLTdQV20wIn19LCJzY29wZSI6W3siYWN0aW9uIjoieC10YXguc3VibWl0LXZhdC1hZHZhbmNlLXJldHVybiIsImRlc2NyaXB0aW9uIjoiVW1zYXR6c3RldWVyLVZvcmFubWVsZHVuZyDDvGJlcm1pdHRlbG4iLCJjb3VudGVycGFydHkiOnsiaWRzIjpbImRlLWZpbmFuenZlcndhbHR1bmciXX0sImNoYW5uZWwiOlsiYXBpIl19XSwiY29uc3RyYWludHMiOnsiZXNjYWxhdGVfdG9faHVtYW4iOlt7IndoZW4iOiJjb3VudGVycGFydHlfbmV3In1dfSwiZGVwdGhfbWF4IjowLCJzdGF0dXMiOnsic3RhdHVzX2xpc3QiOnsiaWR4IjozLCJ1cmkiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXNsaXN0cy8xIn0sInBvaW50IjoiaHR0cHM6Ly9tYW5kYXRzc3RlbGxlLmV4YW1wbGUvc3RhdHVzIn0sIl9zZCI6WyJhR0NUMTUzdmhNQUk5dkFIVlV4MURtYndyQ0F1cTBGel9zbDdlNGQtbkVZIl0sIl9zZF9hbGciOiJzaGEtMjU2In0.vlRYDHej8NO7o1Mvu4DVxfEbFKfHS2bvH1uAzX6nCkVcB4xINvsr337psFkXqjM-40kq9sIm7giShbyc5_I62A~WyJJamxuTUlxcWloYmFJQzRSd2dwSXJ3IiwicHJpbmNpcGFsIix7ImtpbmQiOiJvcmdhbmlzYXRpb24iLCJpZF9yZWYiOiJsZWk6NTI5OTAwMEJFSVNQSUVMMDAwMSIsImx2bCI6ImhpZ2gifV0~"
+}

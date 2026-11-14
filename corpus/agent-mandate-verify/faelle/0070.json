@@ -1,0 +1,72 @@
+{
+  "schema": "pruefstand/fall/v1",
+  "id": "agent-mandate-verify/2026/0070",
+  "art": "entscheidung",
+  "titel": "Testamentsvollstrecker lässt Konto schließen",
+  "beschreibung": "Testamentsvollstrecker lässt Konto schließen",
+  "eingabe": {
+    "jetzt": 1793955720,
+    "vertrauen": {
+      "issuers": {
+        "https://mandatsstelle.example": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "2sQUapnep-PLzBqoq-TsVQdN3IpYgRIxislaMfRy1EU",
+            "y": "8Tn1mGIZ6_EiyNkDvwCuovkWK63H8EOAsJoz3v3y1dk"
+          }
+        ]
+      }
+    },
+    "status": {
+      "lists": {
+        "https://mandatsstelle.example/statuslists/1": "eyJhbGciOiJFUzI1NiIsInR5cCI6InN0YXR1c2xpc3Qrand0In0.eyJzdWIiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXNsaXN0cy8xIiwiaWF0IjoxNzkzOTU1NzEwLCJleHAiOjE3OTM5NTkzMTAsInR0bCI6MzYwMCwic3RhdHVzX2xpc3QiOnsiYml0cyI6MiwibHN0IjoiZU5wallHQmdBQUFBQkFBQiJ9fQ.aZxe5cw80rTiaDEvgY-PRDvp1tkgqY2UZy9QUpaSTVEs2TvcG9MklYNT5rLHb00n_uKcl9h8YF5P9whOMFUCbQ"
+      },
+      "points": {}
+    },
+    "anfrage": {
+      "presentation": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJ1cm46amt0OkRMYUlQUThaUmdFMDBiNEt4czVNcDJnanFReVhMYkp1ZnFtZ0M3bjRnc0kiLCJpYXQiOjE3OTM5NTU2MDAsImV4cCI6MTc5NTE2NTIwMCwidmN0IjoidXJuOmFnZW50LW1hbmRhdGU6MSIsImtpbmQiOiJtYW5kYXRlIiwiYWdlbnQiOnsib3BlcmF0b3IiOiJOYWNobGFzcy1BZ2VudCJ9LCJjbmYiOnsiandrIjp7Imt0eSI6IkVDIiwiY3J2IjoiUC0yNTYiLCJ4IjoicVBoRkVTOWN0ZmpSaWprM1EyUlpVXzFmOVVhZlU0Y1U5R1lHcC1LU1JwVSIsInkiOiJWRlRYR1kzalFtR01FZ3oycmJZelNEMXl4a0pRVkxnNWtOR1YzSU93TFlvIn19LCJzY29wZSI6W3siYWN0aW9uIjoiYWNjb3VudC5jbG9zZSIsImNvdW50ZXJwYXJ0eSI6eyJpZHMiOlsicGxhdHRmb3JtLWEiXX19XSwicGFyZW50IjoiYW06c2hhMjU2OlRUaXI1azBua0p3X0pDbE4tMy1RcFRwZ3dBdk9Gc1lubUNQWlRUdXUyUGciLCJkZXB0aF9tYXgiOjAsIl9zZCI6WyJUdDRuX2M0S3lTelEtc1hldU8xWGRQZGxRd1ZqVE5vanVHZ2cxZENkWFpBIl0sIl9zZF9hbGciOiJzaGEtMjU2In0.OTnUgH0GQDxD5iOKlfwZSzq7VeeomjiMCOv5zLQhC4s85oQnAtUetLHRGSo00TOMEqSs1wHVzY9W6RByvAybRg~WyJSVGRzNV94X0JpcnNMSmNDRUJZTTBBIiwicHJpbmNpcGFsIix7ImtpbmQiOiJwZXJzb24iLCJpZF9yZWYiOiJwaWQ6YmVpc3BpZWwtZXJibGFzc2VyLTAwMDMiLCJsdmwiOiJoaWdoIn1d~eyJhbGciOiJFUzI1NiIsInR5cCI6ImtiK2p3dCJ9.eyJpYXQiOjE3OTM5NTU3MTUsImF1ZCI6Imh0dHBzOi8vbGllZmVyYW50LmV4YW1wbGUiLCJub25jZSI6Im4ta29ycHVzLTAwMDEiLCJzZF9oYXNoIjoic2ZFSjBBT3d4YVUwWUk5clhMZ3Vsa1NiME8tc1FVeEVuWUlCX2FTcXROVSJ9.FX2Hi5TJx_K2-Z8dNvjCfMYvk_0Kb62woVHACpkAcaFkoeuzp32mZq5-MPZgJWuZBCPZbG4l7RzdInmYakvjnw",
+      "chain": [
+        "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZSIsImlhdCI6MTc5Mzk1NTYwMCwiZXhwIjoxODA5NTA3NjAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1ldGEiLCJtb2RlIjoic3VjY2Vzc2lvbiIsImhvbGRlciI6eyJyb2xlIjoiZXhlY3V0b3IifSwiY25mIjp7Imp3ayI6eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2IiwieCI6IncyZkhETzZOTTdsOGFXTVVYYVpNWDJCaVpadlhoNGN2WWh4QXFYbW1oUDAiLCJ5IjoiWXpmLXhpeDVIY3VpSTBvN01YZjVnMkRTVUtTcnU3ZUxkSmRVdmc3Y0g4VSJ9fSwic2NvcGUiOlt7ImFjdGlvbiI6ImFjY291bnQuY2xvc2UiLCJjb3VudGVycGFydHkiOnsiYW55Ijp0cnVlfX0seyJhY3Rpb24iOiJkYXRhLmV4cG9ydCIsImNvdW50ZXJwYXJ0eSI6eyJhbnkiOnRydWV9fV0sImV2aWRlbmNlX3JlZiI6InN0ZXJiZXVya3VuZGU6YmVpc3BpZWwiLCJkZXB0aF9tYXgiOjEsInN0YXR1cyI6eyJzdGF0dXNfbGlzdCI6eyJpZHgiOjIsInVyaSI6Imh0dHBzOi8vbWFuZGF0c3N0ZWxsZS5leGFtcGxlL3N0YXR1c2xpc3RzLzEifSwicG9pbnQiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXMifSwiX3NkIjpbImFYVWNNTXRvOHNObk5PYUNoaU1taWM1YVpISk5kQ0Q0ZEt0aTdsdHpESkUiXSwiX3NkX2FsZyI6InNoYS0yNTYifQ.thpE2AzmyKvYhJIheVOf7fN44NZFS5XuFtq6y2yKtMYwdOgqhusHF2XjP3EI78FhWpZZRSuGmws_gWnEfn97xQ~WyJTeUxyaWNSYTBNWXctYWdhM0hmYjN3IiwicHJpbmNpcGFsIix7ImtpbmQiOiJwZXJzb24iLCJpZF9yZWYiOiJwaWQ6YmVpc3BpZWwtZXJibGFzc2VyLTAwMDMiLCJsdmwiOiJoaWdoIn1d~"
+      ],
+      "aud": "https://lieferant.example",
+      "nonce": "n-korpus-0001",
+      "action": {
+        "name": "account.close",
+        "counterparty": {
+          "id": "plattform-a"
+        }
+      },
+      "context": {}
+    }
+  },
+  "erwartet": {
+    "decision": {
+      "exakt": "allow"
+    },
+    "reasons": {
+      "menge": []
+    },
+    "notes": {
+      "menge": []
+    }
+  },
+  "rechtsgrundlage": [
+    {
+      "fundstelle": "Agent Mandate v1 § 6",
+      "abgerufen": "2026-11-06"
+    }
+  ],
+  "gueltig_ab": "2026-11-06",
+  "gueltig_bis": null,
+  "status": "entwurf",
+  "herkunft": {
+    "erzeugt": "ki",
+    "quelle": "corpus/erzeuge.py",
+    "erzeugt_am": "2026-11-06"
+  },
+  "tags": [
+    "meta",
+    "nachlass"
+  ]
+}

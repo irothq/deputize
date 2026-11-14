@@ -1,0 +1,104 @@
+# Prüfkorpus für irot Prüfstand – erzeugt von corpus/erzeuge.py, nicht ändern.
+schema: pruefstand/korpus/v1
+id: agent-mandate-verify
+version: '2026.11'
+titel: Agent Mandate v1 – Prüfung von Vollmachten für KI-Agenten
+beschreibung: 'Eingabe wie POST /verify, dazu jetzt (Unix-Sekunden), vertrauen (issuers → JWK), policy
+  (optional) und status (lists: uri → statuslist+jwt, points: url → mandate-status+jwt). Erwartet: decision
+  exakt, reasons und notes als Menge (spec § 8). Adapter: lokal deputize.pruefstand_adapter:pruefe. Schlüssel:
+  Key.test_key(<name>), nur für dieses Korpus. Lizenz vorgeschlagen, Entscheidung des Inhabers offen.'
+sprache: de
+lizenz: CC-BY-4.0
+herausgeber: irot (Deputize)
+eingabe_schema:
+  type: object
+  required:
+  - jetzt
+  - vertrauen
+  - anfrage
+  properties:
+    jetzt:
+      type: integer
+    vertrauen:
+      type: object
+      required:
+      - issuers
+    policy:
+      type: object
+    status:
+      type: object
+    anfrage:
+      type: object
+      required:
+      - presentation
+      - aud
+      - nonce
+      - action
+ausgabe_schema:
+  type: object
+  required:
+  - decision
+  - reasons
+  - notes
+  properties:
+    decision:
+      enum:
+      - allow
+      - escalate
+      - indeterminate
+      - deny
+    reasons:
+      type: array
+      items:
+        enum:
+        - action_not_in_scope
+        - alg_unsupported
+        - chain_broadens
+        - chain_child_lifetime_exceeds_policy
+        - chain_issuer_mismatch
+        - chain_parent_mismatch
+        - chain_parent_missing
+        - chain_principal_mismatch
+        - chain_too_deep
+        - channel_not_allowed
+        - counterparty_not_allowed
+        - currency_mismatch
+        - disclosure_duplicate
+        - disclosure_invalid
+        - disclosure_unreferenced
+        - escalation_required
+        - expired
+        - holder_binding_invalid
+        - holder_binding_missing
+        - issuer_untrusted
+        - kb_aud_mismatch
+        - kb_nonce_mismatch
+        - kb_stale
+        - lifetime_exceeds_policy
+        - limit_exceeded
+        - malformed
+        - max_actions_exceeded
+        - meta_cannot_act
+        - not_yet_valid
+        - pulse_stale
+        - schema_invalid
+        - scope_expired
+        - sd_hash_mismatch
+        - signature_invalid
+        - status_extinguished
+        - status_missing
+        - status_revoked
+        - status_stale
+        - status_suspended
+        - status_unavailable
+        - typ_invalid
+    notes:
+      type: array
+      items:
+        enum:
+        - counterparty_known_unspecified
+        - limit_amount_missing
+        - limit_period_unchecked
+        - max_actions_unchecked
+kriterium:
+  art: alle

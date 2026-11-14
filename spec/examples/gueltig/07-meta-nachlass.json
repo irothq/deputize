@@ -1,0 +1,51 @@
+{
+  "beschreibung": "Meta-Mandat Testamentsvollstrecker nach Tod des Mandanten",
+  "claims": {
+    "iss": "https://mandatsstelle.example",
+    "iat": 1793923200,
+    "exp": 1801699200,
+    "vct": "urn:agent-mandate:1",
+    "kind": "meta",
+    "mode": "succession",
+    "holder": {
+      "role": "executor"
+    },
+    "principal": {
+      "kind": "person",
+      "id_ref": "pid:beispiel-erblasser-0003",
+      "lvl": "high"
+    },
+    "cnf": {
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "w2fHDO6NM7l8aWMUXaZMX2BiZZvXh4cvYhxAqXmmhP0",
+        "y": "Yzf-xix5HcuiI0o7MXf5g2DSUKSru7eLdJdUvg7cH8U"
+      }
+    },
+    "scope": [
+      {
+        "action": "account.close",
+        "counterparty": {
+          "any": true
+        }
+      },
+      {
+        "action": "data.export",
+        "counterparty": {
+          "any": true
+        }
+      }
+    ],
+    "evidence_ref": "sterbeurkunde:beispiel",
+    "depth_max": 1,
+    "status": {
+      "status_list": {
+        "idx": 5,
+        "uri": "https://mandatsstelle.example/statuslists/1"
+      },
+      "point": "https://mandatsstelle.example/status"
+    }
+  },
+  "sd_jwt": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZSIsImlhdCI6MTc5MzkyMzIwMCwiZXhwIjoxODAxNjk5MjAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1ldGEiLCJtb2RlIjoic3VjY2Vzc2lvbiIsImhvbGRlciI6eyJyb2xlIjoiZXhlY3V0b3IifSwiY25mIjp7Imp3ayI6eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2IiwieCI6IncyZkhETzZOTTdsOGFXTVVYYVpNWDJCaVpadlhoNGN2WWh4QXFYbW1oUDAiLCJ5IjoiWXpmLXhpeDVIY3VpSTBvN01YZjVnMkRTVUtTcnU3ZUxkSmRVdmc3Y0g4VSJ9fSwic2NvcGUiOlt7ImFjdGlvbiI6ImFjY291bnQuY2xvc2UiLCJjb3VudGVycGFydHkiOnsiYW55Ijp0cnVlfX0seyJhY3Rpb24iOiJkYXRhLmV4cG9ydCIsImNvdW50ZXJwYXJ0eSI6eyJhbnkiOnRydWV9fV0sImV2aWRlbmNlX3JlZiI6InN0ZXJiZXVya3VuZGU6YmVpc3BpZWwiLCJkZXB0aF9tYXgiOjEsInN0YXR1cyI6eyJzdGF0dXNfbGlzdCI6eyJpZHgiOjUsInVyaSI6Imh0dHBzOi8vbWFuZGF0c3N0ZWxsZS5leGFtcGxlL3N0YXR1c2xpc3RzLzEifSwicG9pbnQiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXMifSwiX3NkIjpbIlpIai00QXB4VkdBSEZ1TGo3T1pkaHZIWGI3MTV2QzczM1d0YzN1Z29jVW8iXSwiX3NkX2FsZyI6InNoYS0yNTYifQ.3IDG4AsUdAoTQGsfTlDUKxaWn3LREB9RwColgZP-YwjZXV3nfIGWBQaXaBKrjLnwnvtHYUm_iSxoaoM86Ecoww~WyJLc25jLWVOOHJKbFBnMGY3WUtrcTBBIiwicHJpbmNpcGFsIix7ImtpbmQiOiJwZXJzb24iLCJpZF9yZWYiOiJwaWQ6YmVpc3BpZWwtZXJibGFzc2VyLTAwMDMiLCJsdmwiOiJoaWdoIn1d~"
+}

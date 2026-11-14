@@ -1,0 +1,65 @@
+{
+  "hinweis": "Nur Testschlüssel (Key.test_key)",
+  "keys": {
+    "mandatsstelle": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "2sQUapnep-PLzBqoq-TsVQdN3IpYgRIxislaMfRy1EU",
+      "y": "8Tn1mGIZ6_EiyNkDvwCuovkWK63H8EOAsJoz3v3y1dk"
+    },
+    "agent-einkauf": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "0KtjcpUKeobUjt1oCeu_ntlzUtP8K-FNzJS-sT71bV4",
+      "y": "DGx_ND8P-_ipCtkHUodMLaLijXYgp1KJc_2UPoiQyxo"
+    },
+    "agent-verkauf": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "nZAq0G-slb04_iamF-JLw-VMd4uIodSkOXYjTgEPqYg",
+      "y": "nxxKn2k-zj_qyyper2vjQb4LuEYLiP1m6euppI5ffMQ"
+    },
+    "agent-antrag": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "hSKKa8ttnISqkX4PHAcIJZp1oRzGp0eHrQJtfB79PaQ",
+      "y": "nR9NE_BwvejYZjTizTumqkJUBLl4MN3PVRZkpz2OdW0"
+    },
+    "agent-kanzlei": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "AvrLcIxmj5uVogTnye12wZ-H3OnW0OZhZXqOwG6VLG4",
+      "y": "EIVLPK5u2QYHU08SapfNcCR9usRTgDgpdo6sf-7PWm0"
+    },
+    "agent-unter": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "l4homY76Wa6ZPzMX6FIdTrBaQ7ojkuhwEZJ2Mn3ehEA",
+      "y": "k4Q5Unjlg4gDDhZ2XBzFEtRxLSqIBV7KIxnwmLpfRu4"
+    },
+    "agent-instandhaltung": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "ihrijNFkdAI75i1ahVAqpBTrHX6WZ9JRg68YNLd-svA",
+      "y": "P1P6bvJgVwpPwpzgJLKLopjcc6sERHvD3oZ-UzTESug"
+    },
+    "agent-versand": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "rs-khMe4lgcv2HIomBWQIwkIQ83pq2kL3enf2Ui2kN4",
+      "y": "zTHnsYqyX4Bh1Yj6vVJ5x0MT61Xr-eA4d5kEvBbMmZs"
+    },
+    "elternteil": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "jRyn4rtXrJev3oWJuq-btK1jlzXKa5-Jye5UXIaPov8",
+      "y": "Mso0CoOe6BZoIeScHrthEBnq0s35VZ01WsL0JhQB3C8"
+    },
+    "testamentsvollstrecker": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "w2fHDO6NM7l8aWMUXaZMX2BiZZvXh4cvYhxAqXmmhP0",
+      "y": "Yzf-xix5HcuiI0o7MXf5g2DSUKSru7eLdJdUvg7cH8U"
+    }
+  }
+}

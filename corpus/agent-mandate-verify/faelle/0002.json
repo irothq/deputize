@@ -1,0 +1,74 @@
+{
+  "schema": "pruefstand/fall/v1",
+  "id": "agent-mandate-verify/2026/0002",
+  "art": "entscheidung",
+  "titel": "Vorlage nicht lesbar",
+  "beschreibung": "Vorlage nicht lesbar",
+  "eingabe": {
+    "jetzt": 1793955720,
+    "vertrauen": {
+      "issuers": {
+        "https://mandatsstelle.example": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "2sQUapnep-PLzBqoq-TsVQdN3IpYgRIxislaMfRy1EU",
+            "y": "8Tn1mGIZ6_EiyNkDvwCuovkWK63H8EOAsJoz3v3y1dk"
+          }
+        ]
+      }
+    },
+    "status": {
+      "lists": {
+        "https://mandatsstelle.example/statuslists/1": "eyJhbGciOiJFUzI1NiIsInR5cCI6InN0YXR1c2xpc3Qrand0In0.eyJzdWIiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXNsaXN0cy8xIiwiaWF0IjoxNzkzOTU1NzEwLCJleHAiOjE3OTM5NTkzMTAsInR0bCI6MzYwMCwic3RhdHVzX2xpc3QiOnsiYml0cyI6MiwibHN0IjoiZU5wallHQmdBQUFBQkFBQiJ9fQ.aZxe5cw80rTiaDEvgY-PRDvp1tkgqY2UZy9QUpaSTVEs2TvcG9MklYNT5rLHb00n_uKcl9h8YF5P9whOMFUCbQ"
+      },
+      "points": {}
+    },
+    "anfrage": {
+      "presentation": "kein-sd-jwt",
+      "chain": [],
+      "aud": "https://lieferant.example",
+      "nonce": "n-korpus-0001",
+      "action": {
+        "name": "procure.request-quote",
+        "channel": "email",
+        "counterparty": {
+          "classes": [
+            "lieferantenliste:muster"
+          ]
+        }
+      },
+      "context": {}
+    }
+  },
+  "erwartet": {
+    "decision": {
+      "exakt": "deny"
+    },
+    "reasons": {
+      "menge": [
+        "malformed"
+      ]
+    },
+    "notes": {
+      "menge": []
+    }
+  },
+  "rechtsgrundlage": [
+    {
+      "fundstelle": "Agent Mandate v1 § 8",
+      "abgerufen": "2026-11-06"
+    }
+  ],
+  "gueltig_ab": "2026-11-06",
+  "gueltig_bis": null,
+  "status": "entwurf",
+  "herkunft": {
+    "erzeugt": "ki",
+    "quelle": "corpus/erzeuge.py",
+    "erzeugt_am": "2026-11-06"
+  },
+  "tags": [
+    "form"
+  ]
+}

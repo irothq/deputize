@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agent-mandate:1:schema",
+  "title": "Agent Mandate v1 – Claims nach Auflösung der Disclosures",
+  "type": "object",
+  "required": ["iss", "iat", "exp", "vct", "kind", "principal", "cnf", "scope", "depth_max"],
+  "properties": {
+    "iss": {"type": "string", "minLength": 1},
+    "iat": {"$ref": "#/$defs/zeit"},
+    "nbf": {"$ref": "#/$defs/zeit"},
+    "exp": {"$ref": "#/$defs/zeit"},
+    "vct": {"const": "urn:agent-mandate:1"},
+    "kind": {"enum": ["mandate", "meta"]},
+    "principal": {
+      "type": "object",
+      "required": ["kind", "id_ref", "lvl"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"enum": ["person", "organisation"]},
+        "id_ref": {"type": "string", "pattern": "^(pid|lei|ebw|eid|key):[A-Za-z0-9._:-]{4,128}$"},
+        "lvl": {"enum": ["low", "substantial", "high"]}
+      }
+    },
+    "agent": {
+      "type": "object",
+      "required": ["operator"],
+      "additionalProperties": false,
+      "properties": {
+        "operator": {"type": "string", "minLength": 1, "maxLength": 200},
+        "ans": {"type": "string", "maxLength": 253},
+        "model_decl": {"type": "string", "maxLength": 200}
+      }
+    },
+    "holder": {
+      "type": "object",
+      "required": ["role"],
+      "additionalProperties": false,
+      "properties": {
+        "role": {"enum": ["parent", "guardian", "heir", "executor"]}
+      }
+    },
+    "mode": {"enum": ["minor", "guardianship", "succession"]},
+    "evidence_ref": {"type": "string", "maxLength": 200},
+    "cnf": {
+      "type": "object",
+      "required": ["jwk"],
+      "additionalProperties": false,
+      "properties": {"jwk": {"$ref": "#/$defs/ec_jwk"}}
+    },
+    "scope": {"type": "array", "minItems": 1, "maxItems": 64, "items": {"$ref": "#/$defs/scope_eintrag"}},
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "max_actions": {"type": "integer", "minimum": 1},
+        "requires_fresh_pulse_s": {"type": "integer", "minimum": 60},
+        "escalate_to_human": {"type": "array", "items": {"$ref": "#/$defs/eskalation"}}
+      }
+    },
+    "parent": {"$ref": "#/$defs/mandate_id"},
+    "depth_max": {"type": "integer", "minimum": 0, "maximum": 8},
+    "liability": {
+      "type": "object",
+      "required": ["text", "jurisdiction"],
+      "additionalProperties": false,
+      "properties": {
+        "text": {"type": "string", "minLength": 1, "maxLength": 1000},
+        "jurisdiction": {"type": "string", "pattern": "^[A-Z]{2}$"}
+      }
+    },
+    "status": {
+      "type": "object",
+      "required": ["status_list"],
+      "properties": {
+        "status_list": {
+          "type": "object",
+          "required": ["idx", "uri"],
+          "properties": {
+            "idx": {"type": "integer", "minimum": 0},
+            "uri": {"type": "string", "minLength": 1}
+          }
+        },
+        "point": {"type": "string", "minLength": 1}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"kind": {"const": "mandate"}}},
+      "then": {"required": ["agent"], "not": {"anyOf": [{"required": ["mode"]}, {"required": ["holder"]}]}}
+    },
+    {
+      "if": {"properties": {"kind": {"const": "meta"}}},
+      "then": {
+        "required": ["mode", "holder"],
+        "properties": {"depth_max": {"minimum": 1}},
+        "not": {"required": ["agent"]}
+      }
+    }
+  ],
+  "$defs": {
+    "zeit": {"type": "integer", "minimum": 0},
+    "mandate_id": {"type": "string", "pattern": "^am:sha256:[A-Za-z0-9_-]{43}$"},
+    "betrag": {"type": "string", "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,2})?$"},
+    "waehrung": {"type": "string", "pattern": "^[A-Z]{3}$"},
+    "aktion": {"type": "string", "pattern": "^(x-)?[a-z][a-z0-9-]*(\\.[a-z0-9][a-z0-9-]*)*(\\.\\*)?$", "maxLength": 128},
+    "ec_jwk": {
+      "type": "object",
+      "required": ["kty", "crv", "x", "y"],
+      "properties": {
+        "kty": {"const": "EC"},
+        "crv": {"const": "P-256"},
+        "x": {"type": "string", "pattern": "^[A-Za-z0-9_-]{43}$"},
+        "y": {"type": "string", "pattern": "^[A-Za-z0-9_-]{43}$"}
+      },
+      "not": {"required": ["d"]}
+    },
+    "scope_eintrag": {
+      "type": "object",
+      "required": ["action", "counterparty"],
+      "additionalProperties": false,
+      "properties": {
+        "action": {"$ref": "#/$defs/aktion"},
+        "description": {"type": "string", "maxLength": 500},
+        "counterparty": {
+          "type": "object",
+          "minProperties": 1,
+          "maxProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "any": {"const": true},
+            "ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+            "classes": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+          }
+        },
+        "limit": {
+          "type": "object",
+          "required": ["amount", "currency", "per"],
+          "additionalProperties": false,
+          "properties": {
+            "amount": {"$ref": "#/$defs/betrag"},
+            "currency": {"$ref": "#/$defs/waehrung"},
+            "per": {"enum": ["action", "day", "month", "total"]}
+          }
+        },
+        "channel": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"enum": ["api", "email", "web", "phone", "letter", "mcp", "a2a"]}
+        },
+        "valid_until": {"$ref": "#/$defs/zeit"}
+      }
+    },
+    "eskalation": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["when", "amount", "currency"],
+          "additionalProperties": false,
+          "properties": {
+            "when": {"const": "amount_over"},
+            "amount": {"$ref": "#/$defs/betrag"},
+            "currency": {"$ref": "#/$defs/waehrung"}
+          }
+        },
+        {
+          "type": "object",
+          "required": ["when", "action"],
+          "additionalProperties": false,
+          "properties": {"when": {"const": "action"}, "action": {"$ref": "#/$defs/aktion"}}
+        },
+        {
+          "type": "object",
+          "required": ["when"],
+          "additionalProperties": false,
+          "properties": {"when": {"const": "counterparty_new"}}
+        }
+      ]
+    }
+  }
+}

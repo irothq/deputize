@@ -1,0 +1,50 @@
+{
+  "beschreibung": "Meta-Mandat Elternteil für Minderjährigen (bis 18)",
+  "claims": {
+    "iss": "https://mandatsstelle.example",
+    "iat": 1793923200,
+    "exp": 1825459200,
+    "vct": "urn:agent-mandate:1",
+    "kind": "meta",
+    "mode": "minor",
+    "holder": {
+      "role": "parent"
+    },
+    "principal": {
+      "kind": "person",
+      "id_ref": "pid:beispiel-kind-0002",
+      "lvl": "high"
+    },
+    "cnf": {
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "jRyn4rtXrJev3oWJuq-btK1jlzXKa5-Jye5UXIaPov8",
+        "y": "Mso0CoOe6BZoIeScHrthEBnq0s35VZ01WsL0JhQB3C8"
+      }
+    },
+    "scope": [
+      {
+        "action": "purchase.*",
+        "counterparty": {
+          "any": true
+        },
+        "limit": {
+          "amount": "50",
+          "currency": "EUR",
+          "per": "month"
+        }
+      }
+    ],
+    "evidence_ref": "geburtsurkunde:beispiel",
+    "depth_max": 1,
+    "status": {
+      "status_list": {
+        "idx": 4,
+        "uri": "https://mandatsstelle.example/statuslists/1"
+      },
+      "point": "https://mandatsstelle.example/status"
+    }
+  },
+  "sd_jwt": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZSIsImlhdCI6MTc5MzkyMzIwMCwiZXhwIjoxODI1NDU5MjAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1ldGEiLCJtb2RlIjoibWlub3IiLCJob2xkZXIiOnsicm9sZSI6InBhcmVudCJ9LCJjbmYiOnsiandrIjp7Imt0eSI6IkVDIiwiY3J2IjoiUC0yNTYiLCJ4IjoialJ5bjRydFhySmV2M29XSnVxLWJ0SzFqbHpYS2E1LUp5ZTVVWElhUG92OCIsInkiOiJNc28wQ29PZTZCWm9JZVNjSHJ0aEVCbnEwczM1VlowMVdzTDBKaFFCM0M4In19LCJzY29wZSI6W3siYWN0aW9uIjoicHVyY2hhc2UuKiIsImNvdW50ZXJwYXJ0eSI6eyJhbnkiOnRydWV9LCJsaW1pdCI6eyJhbW91bnQiOiI1MCIsImN1cnJlbmN5IjoiRVVSIiwicGVyIjoibW9udGgifX1dLCJldmlkZW5jZV9yZWYiOiJnZWJ1cnRzdXJrdW5kZTpiZWlzcGllbCIsImRlcHRoX21heCI6MSwic3RhdHVzIjp7InN0YXR1c19saXN0Ijp7ImlkeCI6NCwidXJpIjoiaHR0cHM6Ly9tYW5kYXRzc3RlbGxlLmV4YW1wbGUvc3RhdHVzbGlzdHMvMSJ9LCJwb2ludCI6Imh0dHBzOi8vbWFuZGF0c3N0ZWxsZS5leGFtcGxlL3N0YXR1cyJ9LCJfc2QiOlsibXdhUHRSTE9SRXdwXzZqSXBEek9hLU9yOTY3all2LVVod3U1cXlNSWl5QSJdLCJfc2RfYWxnIjoic2hhLTI1NiJ9.8dMhM3VoBHENlEC9g-F3FAFrDQsPSfeEYLpdWQDGTjDN1BXyOtm8UOkwaGvM-1ePokb1C_WSdyc8AXLr7ho0VA~WyIxd3REMzg2YjVhSVd3Nm0wYm9LLVhRIiwicHJpbmNpcGFsIix7ImtpbmQiOiJwZXJzb24iLCJpZF9yZWYiOiJwaWQ6YmVpc3BpZWwta2luZC0wMDAyIiwibHZsIjoiaGlnaCJ9XQ~"
+}

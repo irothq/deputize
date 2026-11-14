@@ -1,0 +1,62 @@
+{
+  "beschreibung": "Versandagent: Abholung bei einer bekannten Spedition buchen, bis 150 €",
+  "claims": {
+    "iss": "https://mandatsstelle.example",
+    "iat": 1793923200,
+    "exp": 1801699200,
+    "vct": "urn:agent-mandate:1",
+    "kind": "mandate",
+    "principal": {
+      "kind": "organisation",
+      "id_ref": "key:muster-drehteile",
+      "lvl": "substantial"
+    },
+    "agent": {
+      "operator": "irot Order (Versandagent)"
+    },
+    "cnf": {
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "rs-khMe4lgcv2HIomBWQIwkIQ83pq2kL3enf2Ui2kN4",
+        "y": "zTHnsYqyX4Bh1Yj6vVJ5x0MT61Xr-eA4d5kEvBbMmZs"
+      }
+    },
+    "scope": [
+      {
+        "action": "logistics.book-pickup",
+        "description": "Abholung bei der Spedition buchen, nur über die Schnittstelle",
+        "counterparty": {
+          "ids": [
+            "spedition-nord"
+          ]
+        },
+        "limit": {
+          "amount": "150",
+          "currency": "EUR",
+          "per": "action"
+        },
+        "channel": [
+          "api"
+        ],
+        "valid_until": 1799107200
+      }
+    ],
+    "constraints": {
+      "escalate_to_human": [
+        {
+          "when": "counterparty_new"
+        }
+      ]
+    },
+    "depth_max": 0,
+    "status": {
+      "status_list": {
+        "idx": 7,
+        "uri": "https://mandatsstelle.example/statuslists/1"
+      },
+      "point": "https://mandatsstelle.example/status"
+    }
+  },
+  "sd_jwt": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZSIsImlhdCI6MTc5MzkyMzIwMCwiZXhwIjoxODAxNjk5MjAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1hbmRhdGUiLCJhZ2VudCI6eyJvcGVyYXRvciI6Imlyb3QgT3JkZXIgKFZlcnNhbmRhZ2VudCkifSwiY25mIjp7Imp3ayI6eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2IiwieCI6InJzLWtoTWU0bGdjdjJISW9tQldRSXdrSVE4M3BxMmtMM2VuZjJVaTJrTjQiLCJ5IjoielRIbnNZcXlYNEJoMVlqNnZWSjV4ME1UNjFYci1lQTRkNWtFdkJiTW1acyJ9fSwic2NvcGUiOlt7ImFjdGlvbiI6ImxvZ2lzdGljcy5ib29rLXBpY2t1cCIsImRlc2NyaXB0aW9uIjoiQWJob2x1bmcgYmVpIGRlciBTcGVkaXRpb24gYnVjaGVuLCBudXIgw7xiZXIgZGllIFNjaG5pdHRzdGVsbGUiLCJjb3VudGVycGFydHkiOnsiaWRzIjpbInNwZWRpdGlvbi1ub3JkIl19LCJsaW1pdCI6eyJhbW91bnQiOiIxNTAiLCJjdXJyZW5jeSI6IkVVUiIsInBlciI6ImFjdGlvbiJ9LCJjaGFubmVsIjpbImFwaSJdLCJ2YWxpZF91bnRpbCI6MTc5OTEwNzIwMH1dLCJjb25zdHJhaW50cyI6eyJlc2NhbGF0ZV90b19odW1hbiI6W3sid2hlbiI6ImNvdW50ZXJwYXJ0eV9uZXcifV19LCJkZXB0aF9tYXgiOjAsInN0YXR1cyI6eyJzdGF0dXNfbGlzdCI6eyJpZHgiOjcsInVyaSI6Imh0dHBzOi8vbWFuZGF0c3N0ZWxsZS5leGFtcGxlL3N0YXR1c2xpc3RzLzEifSwicG9pbnQiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZS9zdGF0dXMifSwiX3NkIjpbIjNkUmc1VzF3Y1BXVEZ0VEx4eWg0bUt1XzdQRmxfRkUwVmh5LVVNVmoxVmciXSwiX3NkX2FsZyI6InNoYS0yNTYifQ.Gwanq5N8LlnfJbJ_9EprN9qvZQbZFjc9fJ9atHFFoGb6qkn4H5OKWHjNFF6REmfE8QaTO-5E6YB_N8ecZYwzMQ~WyJoSXdzX3NNMHdUdmY3c29JZHFLLWNBIiwicHJpbmNpcGFsIix7ImtpbmQiOiJvcmdhbmlzYXRpb24iLCJpZF9yZWYiOiJrZXk6bXVzdGVyLWRyZWh0ZWlsZSIsImx2bCI6InN1YnN0YW50aWFsIn1d~"
+}

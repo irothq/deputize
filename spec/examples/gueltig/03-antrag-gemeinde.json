@@ -1,0 +1,55 @@
+{
+  "beschreibung": "Privatperson: Meldebescheinigung über Agent beantragen, mit Puls",
+  "claims": {
+    "iss": "https://mandatsstelle.example",
+    "iat": 1793923200,
+    "exp": 1801699200,
+    "vct": "urn:agent-mandate:1",
+    "kind": "mandate",
+    "principal": {
+      "kind": "person",
+      "id_ref": "pid:beispiel-0001",
+      "lvl": "high"
+    },
+    "agent": {
+      "operator": "Beispiel-Agent GmbH",
+      "ans": "agent.beispiel.example"
+    },
+    "cnf": {
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "hSKKa8ttnISqkX4PHAcIJZp1oRzGp0eHrQJtfB79PaQ",
+        "y": "nR9NE_BwvejYZjTizTumqkJUBLl4MN3PVRZkpz2OdW0"
+      }
+    },
+    "scope": [
+      {
+        "action": "x-gov.request-registration-certificate",
+        "description": "Meldebescheinigung beantragen",
+        "counterparty": {
+          "classes": [
+            "de-gemeinde"
+          ]
+        },
+        "channel": [
+          "api"
+        ],
+        "valid_until": 1796515200
+      }
+    ],
+    "constraints": {
+      "max_actions": 3,
+      "requires_fresh_pulse_s": 604800
+    },
+    "depth_max": 0,
+    "status": {
+      "status_list": {
+        "idx": 2,
+        "uri": "https://mandatsstelle.example/statuslists/1"
+      },
+      "point": "https://mandatsstelle.example/status"
+    }
+  },
+  "sd_jwt": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJpc3MiOiJodHRwczovL21hbmRhdHNzdGVsbGUuZXhhbXBsZSIsImlhdCI6MTc5MzkyMzIwMCwiZXhwIjoxODAxNjk5MjAwLCJ2Y3QiOiJ1cm46YWdlbnQtbWFuZGF0ZToxIiwia2luZCI6Im1hbmRhdGUiLCJhZ2VudCI6eyJvcGVyYXRvciI6IkJlaXNwaWVsLUFnZW50IEdtYkgiLCJhbnMiOiJhZ2VudC5iZWlzcGllbC5leGFtcGxlIn0sImNuZiI6eyJqd2siOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJoU0tLYTh0dG5JU3FrWDRQSEFjSUpacDFvUnpHcDBlSHJRSnRmQjc5UGFRIiwieSI6Im5SOU5FX0J3dmVqWVpqVGl6VHVtcWtKVUJMbDRNTjNQVlJaa3B6Mk9kVzAifX0sInNjb3BlIjpbeyJhY3Rpb24iOiJ4LWdvdi5yZXF1ZXN0LXJlZ2lzdHJhdGlvbi1jZXJ0aWZpY2F0ZSIsImRlc2NyaXB0aW9uIjoiTWVsZGViZXNjaGVpbmlndW5nIGJlYW50cmFnZW4iLCJjb3VudGVycGFydHkiOnsiY2xhc3NlcyI6WyJkZS1nZW1laW5kZSJdfSwiY2hhbm5lbCI6WyJhcGkiXSwidmFsaWRfdW50aWwiOjE3OTY1MTUyMDB9XSwiY29uc3RyYWludHMiOnsibWF4X2FjdGlvbnMiOjMsInJlcXVpcmVzX2ZyZXNoX3B1bHNlX3MiOjYwNDgwMH0sImRlcHRoX21heCI6MCwic3RhdHVzIjp7InN0YXR1c19saXN0Ijp7ImlkeCI6MiwidXJpIjoiaHR0cHM6Ly9tYW5kYXRzc3RlbGxlLmV4YW1wbGUvc3RhdHVzbGlzdHMvMSJ9LCJwb2ludCI6Imh0dHBzOi8vbWFuZGF0c3N0ZWxsZS5leGFtcGxlL3N0YXR1cyJ9LCJfc2QiOlsiMkdnRmV6NnFjNG1nTkVDTHN0YnlJNzFlYmhlSXpTNVJlb2xqTUlTRFAxSSJdLCJfc2RfYWxnIjoic2hhLTI1NiJ9.9vOjtWRxrezqiojsTThCa5XCF4levq-hNJcrTOjRyRLapR3MV8cCCXEZTl9TXBkyYyqCMPXbH31ciPM7yjHhag~WyJwcEZJOXowVHJLSW1xRzFUSU1tU2NnIiwicHJpbmNpcGFsIix7ImtpbmQiOiJwZXJzb24iLCJpZF9yZWYiOiJwaWQ6YmVpc3BpZWwtMDAwMSIsImx2bCI6ImhpZ2gifV0~"
+}
