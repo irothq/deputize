@@ -77,6 +77,20 @@ MUTATIONEN = [
     ("src/deputize/service.py", "if jetzt in (REVOKED, EXTINGUISHED):", "if False:"),
     ("src/deputize/server.py", "if laenge > MAX_KOERPER:", "if False:"),
     ("src/deputize/cli.py", "return CODES[r.decision]", "return 0"),
+    ("src/deputize/wache.py", "return self._offen.pop(nonce, None) is not None", "return True"),
+    ("src/deputize/wache.py", "if not isinstance(nonce, str):", "if False:"),
+    (
+        "src/deputize/wache.py",
+        "for n in [n for n, bis in self._offen.items() if bis <= jetzt]:",
+        "for n in []:",
+    ),
+    ("src/deputize/wache.py", "while len(self._offen) >= self.max_offen:", "while False:"),
+    ("beispiele/mcp_lieferant.py", 'if r.decision != "allow":', "if False:"),
+    (
+        "beispiele/mcp_lieferant.py",
+        "if not isinstance(kette, list)",
+        "if False and not isinstance(kette, list)",
+    ),
     ("src/deputize/service.py", "if eigene:", "if False:"),
     (
         "src/deputize/scope.py",
@@ -138,9 +152,7 @@ def main() -> int:
             print(("tot  " if ok else "LEBT ") + f"{datei}: {alt[:60]}")
             if not ok:
                 lebt.append((datei, alt))
-        print(
-            f"{len(MUTATIONEN) - len(lebt)} von {len(MUTATIONEN)} Mutationen von den Tests getötet"
-        )
+        print(f"{len(auswahl) - len(lebt)} von {len(auswahl)} Mutationen von den Tests getötet")
         return 1 if lebt else 0
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
